@@ -7,6 +7,8 @@
 ![Wearables](https://img.shields.io/badge/Focus-Wearable%20Assistive%20Systems-orange)
 ![Robotics](https://img.shields.io/badge/Focus-Robotics-green)
 
+[Personal Website](https://tian599.github.io) · [Email](mailto:skylee06@163.com)
+
 I am based at the Shien-Ming Wu School of Intelligent Engineering, South China University of Technology. My work sits at the intersection of embodied intelligence, large language models, and wearable systems: from LLM-enhanced assistive glasses to vision-guided robotic hands and mobile robots.
 
 **Open to research and engineering opportunities in embodied AI and large language model applications.**
@@ -38,5 +40,7 @@ A wearable smart-glasses system that combines YOLO-based road-scene perception, 
 
 ## Links
 
+- Website: [tian599.github.io](https://tian599.github.io)
+- Email: [skylee06@163.com](mailto:skylee06@163.com)
 - GitHub: [@Tian599](https://github.com/Tian599)
 - Publication: [IEEE Xplore](https://ieeexplore.ieee.org/document/11804894) · [DOI](https://doi.org/10.1109/ICMLC72115.2026.11804894)
